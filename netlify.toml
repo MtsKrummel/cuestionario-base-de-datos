@@ -1,0 +1,14 @@
+# Despliegue en Netlify como sitio estático (next.config.ts usa output: "export").
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  # Next.js 16 requiere Node.js 20.9 o superior.
+  NODE_VERSION = "22"
+
+# Los archivos con hash de Next.js nunca cambian: se pueden cachear para siempre.
+[[headers]]
+  for = "/_next/static/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
