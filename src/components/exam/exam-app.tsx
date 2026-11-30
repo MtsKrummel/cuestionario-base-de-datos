@@ -207,16 +207,6 @@ export function ExamApp() {
         <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,var(--border)_1px,transparent_1px),linear-gradient(to_bottom,var(--border)_1px,transparent_1px)] [background-size:56px_56px] [mask-image:radial-gradient(ellipse_70%_100%_at_50%_0%,#000_30%,transparent_80%)] opacity-60" />
         <div className="relative mx-auto max-w-6xl px-4 pt-14 pb-10 sm:px-6">
           <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
-            <div className="mb-4 flex flex-wrap items-center gap-2 text-[12px]">
-              <span className="rounded-full border bg-background px-2.5 py-0.5 text-muted-foreground">TUP-BD · Bases de Datos I</span>
-              <span className="rounded-full border bg-background px-2.5 py-0.5 text-muted-foreground">Clase 13 — 2do Parcial</span>
-              <span
-                className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 ${review ? "bg-background text-foreground" : "border-emerald-500/30 bg-emerald-500/5 text-emerald-700 dark:text-emerald-400"}`}
-              >
-                <span className={`size-1.5 rounded-full ${review ? "bg-foreground" : "animate-pulse bg-emerald-500"}`} />
-                {review ? "Finalizado" : "En curso"}
-              </span>
-            </div>
             <h1 className="max-w-3xl text-3xl font-semibold tracking-tight text-balance sm:text-[40px] sm:leading-[1.1]">
               Parcial 2 - Parte Práctica 2026 - COM3 - GB
             </h1>
